@@ -2,8 +2,6 @@ Welcome to the JMF Framework wiki!
 ==================================
 
 
-# JMF Framework
-================
 
 JavaManagementFramework(JMF)     is  invented   by   wilmix jemin  j    at  Jdk1.8.
 
@@ -69,12 +67,9 @@ eg)   WTALLY  is  designed  Using   JMF  framework
 
 i)  It  helps   developers   to  develop  a   enterprise webapplication  as  fast  as   could.
 
-j)  When  used    with  OAKJAVA7   can   eliminate   the  demerits   of  java/j2ee.
+j)  Easy  to   Debug  and  Learnable  framework.
 
-Provide  much  more     code security  when  used  with OAKJAVA7.
-
-k)  Easy  to   Debug  and  Learnable  framework.
-
+and  focused  only  for  JDk versions.
 
 EXAMPLE-1: index.JMF
 =====================
